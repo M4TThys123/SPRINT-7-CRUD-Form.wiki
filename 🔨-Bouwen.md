@@ -5,6 +5,7 @@ Hier Onder staat de code voor het renderen van de API data:
 <section class="members">
 
 </section>
+```
 
 ```javascript
 //API variables
