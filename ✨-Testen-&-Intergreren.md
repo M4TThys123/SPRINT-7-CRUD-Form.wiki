@@ -1,1 +1,1 @@
-s
+Het testen en intergreren heb ik eigenlijk tijdens het hele proces gedaan. Telkens al had ik grote aanpassing gemaakt test ik deze eerst lokaal via de live-server van Visual Studio Code, vervolgens commit & push ik de aanpassingen naar GitHub repo. Vervolgens kijk ik via GitHub pages of mijn aanpassing hetzelfde zijn als op de live server.
